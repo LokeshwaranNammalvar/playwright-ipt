@@ -77,10 +77,6 @@ test('all type', async({page}) => {
     {
       await dialog.accept("SDET course");
     }
-    else 
-    {
-      await dialog.dismiss();
-    }
   })
 
   await page.locator('//button[@id="alertButton"]').click();
