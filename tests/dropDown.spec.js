@@ -25,6 +25,6 @@ test('general drop down', async({page}) => {
 
   await page.locator('//input[@id="react-select-2-input"]').click();
   await page.waitForTimeout(3000);
-  await page.getByText('Group 2, option 2').click();
+  await page.getByText('Group 5').click();
   await page.waitForTimeout(3000);
 })
