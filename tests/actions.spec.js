@@ -42,5 +42,5 @@ test('amazon', async({page}) => {
   await page.locator('//input[@id="twotabsearchtextbox"]').type('Iphone 18 pro max');
   await page.locator('//input[@id="twotabsearchtextbox"]').press('Control+A');
   await page.locator('//input[@id="twotabsearchtextbox"]').press('Backspace');
-  await page.locator('//input[@id="twotabsearchtextbox"]').type('Iphone 16');
+  await page.locator('//input[@id="twotabsearchtextbox"]').type('Iphone 16 pro max');
 })
